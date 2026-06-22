@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MRK Innovations Services — Web Development, Mobile Apps, AI Solutions, Automation, Cloud Services, SaaS Development, Desktop Applications and Enterprise Solutions." />
+  <meta name="keywords" content="web development, mobile apps, AI solutions, automation, cloud services, SaaS, enterprise software, Mysore" />
+  <meta name="author" content="MRK Innovations" />
+  <meta property="og:site_name" content="MRK Innovations" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Services — MRK Innovations" />
+  <meta property="og:description" content="End-to-end technology services built for scale and impact. 8 service areas covering every layer of digital transformation." />
+  <title>Services — MRK Innovations | Innovation Without Boundaries</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+</head>
+<body>
+
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header id="navbar" role="banner">
+    <div class="container">
+      <nav class="nav-inner" aria-label="Main navigation">
+        <a href="index.html" class="nav-logo" aria-label="MRK Innovations home">
+          <img src="assets/logo/mrk-logo-white.png" alt="MRK Innovations" class="nav-logo-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="nav-logo-text" style="display:none;">MRK <span>Innovations</span></span>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link active">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div style="display:flex; align-items:center; gap:1rem;">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">
+            <span class="theme-toggle-icon">☀️</span>
+          </button>
+          <a href="contact.html" class="btn btn-primary nav-cta">Get a Free Consultation</a>
+          <button class="nav-hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+    <a href="index.html" class="nav-link mobile-nav-link display-md">Home</a>
+    <a href="about.html" class="nav-link mobile-nav-link display-md">About</a>
+    <a href="services.html" class="nav-link mobile-nav-link display-md">Services</a>
+    <a href="contact.html" class="nav-link mobile-nav-link display-md">Contact</a>
+    <a href="contact.html" class="btn btn-primary mobile-nav-link">Get a Free Consultation</a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-labelledby="services-page-heading">
+      <div class="page-hero-bg" aria-hidden="true"></div>
+      <div class="page-hero-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="page-hero-content">
+          <div class="page-hero-badge">
+            <span style="width:5px;height:5px;background:var(--emerald);border-radius:50%;display:inline-block;" aria-hidden="true"></span>
+            8 Service Areas
+          </div>
+          <h1 id="services-page-heading" class="display-xl page-hero-title" style="max-width:900px; margin-bottom:1.5rem;">
+            Services Built for<br /><span class="text-emerald">Scale &amp; Impact</span>
+          </h1>
+          <p class="body-lg page-hero-subtitle" style="max-width:560px;">
+            From idea to enterprise — we cover every layer of your digital transformation. Eight specialised service areas, one trusted partner.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SERVICE PANELS — Full-screen GSAP infinite loop
+         Pinned container, horizontal track, 8 panels
+    ════════════════════════════════════════════ -->
+    <section id="service-panels-outer" aria-label="Detailed service descriptions">
+
+      <div id="service-panels-pin">
+        <div id="service-panels-track">
+
+          <!-- ── Panel 01: Web Development ── -->
+          <div class="sp" aria-label="Web Development">
+            <div class="sp-bg sp-bg-01" aria-hidden="true"></div>
+            <div class="sp-content">
+              <div class="sp-left">
+                <div class="sp-num mono">01 / 08</div>
+                <h2 class="sp-title">Web<br>Development</h2>
+                <p class="sp-desc">Scalable, secure and blazing-fast web applications — from customer-facing portals to complex SaaS platforms. Crafted with modern frameworks and performance as a first principle.</p>
+                <ul class="sp-list">
+                  <li>Custom Web Applications &amp; Portals</li>
+                  <li>SaaS Platform Development</li>
+                  <li>E-Commerce &amp; Marketplace Solutions</li>
+                  <li>REST &amp; GraphQL API Development</li>
+                  <li>Progressive Web Apps (PWA)</li>
+                </ul>
+                <div class="sp-tags">
+                  <span class="sp-tag">React</span><span class="sp-tag">Next.js</span><span class="sp-tag">Angular</span><span class="sp-tag">Node.js</span><span class="sp-tag">TypeScript</span>
+                </div>
+              </div>
+              <div class="sp-right" aria-hidden="true">
+                <div class="sp-visual">
+                  <div class="visual-header"><span class="visual-dot visual-dot-red"></span><span class="visual-dot visual-dot-yellow"></span><span class="visual-dot visual-dot-green"></span><span class="visual-filename">web-stack.config</span></div>
+                  <div class="visual-stack">
+                    <p class="visual-comment">// Frontend</p>
+                    <div class="visual-stack-row"><span class="visual-tag">React 18</span><span class="visual-tag">Next.js 14</span><span class="visual-tag">Angular 17</span></div>
+                    <p class="visual-comment">// Backend</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Node.js</span><span class="visual-tag">TypeScript</span><span class="visual-tag">REST / GraphQL</span></div>
+                    <p class="visual-comment">// Database</p>
+                    <div class="visual-stack-row"><span class="visual-tag">PostgreSQL</span><span class="visual-tag">MongoDB</span><span class="visual-tag">Redis</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Panel 02: Mobile App Development ── -->
+          <div class="sp" aria-label="Mobile App Development">
+            <div class="sp-bg sp-bg-02" aria-hidden="true"></div>
+            <div class="sp-content">
+              <div class="sp-left">
+                <div class="sp-num mono">02 / 08</div>
+                <h2 class="sp-title">Mobile App<br>Development</h2>
+                <p class="sp-desc">Native and cross-platform mobile experiences for iOS and Android that users genuinely love. Focused on performance, intuitive UX and long-term maintainability.</p>
+                <ul class="sp-list">
+                  <li>iOS &amp; Android Native Apps</li>
+                  <li>Cross-Platform with Flutter &amp; React Native</li>
+                  <li>App Store Submission &amp; Optimisation</li>
+                  <li>Mobile Backend &amp; API Integration</li>
+                  <li>Offline-First &amp; Push Notifications</li>
+                </ul>
+                <div class="sp-tags">
+                  <span class="sp-tag">Flutter</span><span class="sp-tag">React Native</span><span class="sp-tag">Swift</span><span class="sp-tag">Kotlin</span>
+                </div>
+              </div>
+              <div class="sp-right" aria-hidden="true">
+                <div class="sp-visual">
+                  <div class="visual-header"><span class="visual-dot visual-dot-red"></span><span class="visual-dot visual-dot-yellow"></span><span class="visual-dot visual-dot-green"></span><span class="visual-filename">mobile-stack.config</span></div>
+                  <div class="visual-stack">
+                    <p class="visual-comment">// Cross-Platform</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Flutter 3</span><span class="visual-tag">React Native</span><span class="visual-tag">Dart</span></div>
+                    <p class="visual-comment">// Native</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Swift / SwiftUI</span><span class="visual-tag">Kotlin</span><span class="visual-tag">Jetpack</span></div>
+                    <p class="visual-comment">// Backend</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Firebase</span><span class="visual-tag">Node.js</span><span class="visual-tag">GraphQL</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Panel 03: AI Solutions ── -->
+          <div class="sp" aria-label="AI Solutions">
+            <div class="sp-bg sp-bg-03" aria-hidden="true"></div>
+            <div class="sp-content">
+              <div class="sp-left">
+                <div class="sp-num mono">03 / 08</div>
+                <h2 class="sp-title">AI<br>Solutions</h2>
+                <p class="sp-desc">Intelligent systems, AI assistants and custom ML models that automate decision-making. Practical, accurate and deeply integrated into your workflows.</p>
+                <ul class="sp-list">
+                  <li>AI Chatbots &amp; Conversational Assistants</li>
+                  <li>Natural Language Processing (NLP)</li>
+                  <li>Computer Vision &amp; Image Recognition</li>
+                  <li>Custom LLM Fine-Tuning &amp; RAG Systems</li>
+                  <li>Predictive Analytics &amp; Forecasting</li>
+                </ul>
+                <div class="sp-tags">
+                  <span class="sp-tag">OpenAI</span><span class="sp-tag">LangChain</span><span class="sp-tag">Hugging Face</span><span class="sp-tag">TensorFlow</span><span class="sp-tag">Python</span>
+                </div>
+              </div>
+              <div class="sp-right" aria-hidden="true">
+                <div class="sp-visual">
+                  <div class="visual-header"><span class="visual-dot visual-dot-red"></span><span class="visual-dot visual-dot-yellow"></span><span class="visual-dot visual-dot-green"></span><span class="visual-filename">ai-stack.config</span></div>
+                  <div class="visual-stack">
+                    <p class="visual-comment">// LLM &amp; Agents</p>
+                    <div class="visual-stack-row"><span class="visual-tag">OpenAI GPT-4</span><span class="visual-tag">LangChain</span><span class="visual-tag">LlamaIndex</span></div>
+                    <p class="visual-comment">// ML Frameworks</p>
+                    <div class="visual-stack-row"><span class="visual-tag">TensorFlow</span><span class="visual-tag">PyTorch</span><span class="visual-tag">Hugging Face</span></div>
+                    <p class="visual-comment">// Infrastructure</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Python</span><span class="visual-tag">FastAPI</span><span class="visual-tag">Vector DBs</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Panel 04: Automation ── -->
+          <div class="sp" aria-label="Automation">
+            <div class="sp-bg sp-bg-04" aria-hidden="true"></div>
+            <div class="sp-content">
+              <div class="sp-left">
+                <div class="sp-num mono">04 / 08</div>
+                <h2 class="sp-title">Automation</h2>
+                <p class="sp-desc">Eliminate repetitive work and streamline business workflows with intelligent automation. From simple tasks to complex multi-system integrations.</p>
+                <ul class="sp-list">
+                  <li>Workflow &amp; Business Process Automation</li>
+                  <li>Robotic Process Automation (RPA)</li>
+                  <li>API Integration &amp; Data Pipelines</li>
+                  <li>CI/CD Pipeline Setup &amp; DevOps</li>
+                  <li>Third-Party Integration (CRM, ERP, SaaS)</li>
+                </ul>
+                <div class="sp-tags">
+                  <span class="sp-tag">n8n</span><span class="sp-tag">Zapier</span><span class="sp-tag">Python</span><span class="sp-tag">Node.js</span><span class="sp-tag">REST APIs</span>
+                </div>
+              </div>
+              <div class="sp-right" aria-hidden="true">
+                <div class="sp-visual">
+                  <div class="visual-header"><span class="visual-dot visual-dot-red"></span><span class="visual-dot visual-dot-yellow"></span><span class="visual-dot visual-dot-green"></span><span class="visual-filename">automation-stack.config</span></div>
+                  <div class="visual-stack">
+                    <p class="visual-comment">// No-Code / Low-Code</p>
+                    <div class="visual-stack-row"><span class="visual-tag">n8n</span><span class="visual-tag">Zapier</span><span class="visual-tag">Make</span></div>
+                    <p class="visual-comment">// Custom Scripts</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Python</span><span class="visual-tag">Node.js</span><span class="visual-tag">Shell</span></div>
+                    <p class="visual-comment">// Integration</p>
+                    <div class="visual-stack-row"><span class="visual-tag">REST APIs</span><span class="visual-tag">Webhooks</span><span class="visual-tag">OAuth 2.0</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Panel 05: Cloud Services ── -->
+          <div class="sp" aria-label="Cloud Services">
+            <div class="sp-bg sp-bg-05" aria-hidden="true"></div>
+            <div class="sp-content">
+              <div class="sp-left">
+                <div class="sp-num mono">05 / 08</div>
+                <h2 class="sp-title">Cloud<br>Services</h2>
+                <p class="sp-desc">Migrate, optimise and manage infrastructure on the world's leading cloud platforms with DevOps best practices, IaC and continuous monitoring.</p>
+                <ul class="sp-list">
+                  <li>Cloud Migration &amp; Architecture Design</li>
+                  <li>DevOps Implementation &amp; CI/CD Pipelines</li>
+                  <li>Container Orchestration (Docker &amp; K8s)</li>
+                  <li>Infrastructure as Code (Terraform)</li>
+                  <li>Security Hardening &amp; Cost Optimisation</li>
+                </ul>
+                <div class="sp-tags">
+                  <span class="sp-tag">AWS</span><span class="sp-tag">Azure</span><span class="sp-tag">Google Cloud</span><span class="sp-tag">Docker</span><span class="sp-tag">Kubernetes</span>
+                </div>
+              </div>
+              <div class="sp-right" aria-hidden="true">
+                <div class="sp-visual">
+                  <div class="visual-header"><span class="visual-dot visual-dot-red"></span><span class="visual-dot visual-dot-yellow"></span><span class="visual-dot visual-dot-green"></span><span class="visual-filename">cloud-stack.config</span></div>
+                  <div class="visual-stack">
+                    <p class="visual-comment">// Cloud Providers</p>
+                    <div class="visual-stack-row"><span class="visual-tag">AWS</span><span class="visual-tag">Azure</span><span class="visual-tag">GCP</span></div>
+                    <p class="visual-comment">// Containers</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Docker</span><span class="visual-tag">Kubernetes</span><span class="visual-tag">Helm</span></div>
+                    <p class="visual-comment">// IaC &amp; Monitoring</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Terraform</span><span class="visual-tag">Prometheus</span><span class="visual-tag">Grafana</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Panel 06: SaaS Development ── -->
+          <div class="sp" aria-label="SaaS Development">
+            <div class="sp-bg sp-bg-06" aria-hidden="true"></div>
+            <div class="sp-content">
+              <div class="sp-left">
+                <div class="sp-num mono">06 / 08</div>
+                <h2 class="sp-title">SaaS<br>Development</h2>
+                <p class="sp-desc">Cloud-based software products architected for multi-tenancy, scale and recurring revenue. Subscription billing, tenant isolation and admin dashboards end-to-end.</p>
+                <ul class="sp-list">
+                  <li>Multi-Tenant SaaS Architecture</li>
+                  <li>Subscription Billing &amp; Payment Integration</li>
+                  <li>Admin Dashboards &amp; Analytics</li>
+                  <li>User Management &amp; Role-Based Access</li>
+                  <li>Onboarding Flows &amp; Customer Portals</li>
+                </ul>
+                <div class="sp-tags">
+                  <span class="sp-tag">React</span><span class="sp-tag">Node.js</span><span class="sp-tag">PostgreSQL</span><span class="sp-tag">Stripe</span><span class="sp-tag">AWS</span>
+                </div>
+              </div>
+              <div class="sp-right" aria-hidden="true">
+                <div class="sp-visual">
+                  <div class="visual-header"><span class="visual-dot visual-dot-red"></span><span class="visual-dot visual-dot-yellow"></span><span class="visual-dot visual-dot-green"></span><span class="visual-filename">saas-stack.config</span></div>
+                  <div class="visual-stack">
+                    <p class="visual-comment">// Frontend</p>
+                    <div class="visual-stack-row"><span class="visual-tag">React</span><span class="visual-tag">Next.js</span><span class="visual-tag">Tailwind</span></div>
+                    <p class="visual-comment">// Backend &amp; DB</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Node.js</span><span class="visual-tag">PostgreSQL</span><span class="visual-tag">Redis</span></div>
+                    <p class="visual-comment">// Payments &amp; Auth</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Stripe</span><span class="visual-tag">Auth0</span><span class="visual-tag">AWS S3</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Panel 07: Desktop Applications ── -->
+          <div class="sp" aria-label="Desktop Applications">
+            <div class="sp-bg sp-bg-07" aria-hidden="true"></div>
+            <div class="sp-content">
+              <div class="sp-left">
+                <div class="sp-num mono">07 / 08</div>
+                <h2 class="sp-title">Desktop<br>Applications</h2>
+                <p class="sp-desc">Powerful desktop software for Windows, macOS and Linux. Fast, reliable and a pleasure to use — from lightweight utilities to performance-critical enterprise tools.</p>
+                <ul class="sp-list">
+                  <li>Windows &amp; macOS Native Development</li>
+                  <li>Cross-Platform (Windows / Mac / Linux)</li>
+                  <li>Legacy Application Modernisation</li>
+                  <li>Desktop-to-Cloud Sync &amp; Integration</li>
+                  <li>Installer Creation &amp; Auto-Update Systems</li>
+                </ul>
+                <div class="sp-tags">
+                  <span class="sp-tag">Electron</span><span class="sp-tag">.NET</span><span class="sp-tag">Java</span><span class="sp-tag">C++</span><span class="sp-tag">Tauri</span>
+                </div>
+              </div>
+              <div class="sp-right" aria-hidden="true">
+                <div class="sp-visual">
+                  <div class="visual-header"><span class="visual-dot visual-dot-red"></span><span class="visual-dot visual-dot-yellow"></span><span class="visual-dot visual-dot-green"></span><span class="visual-filename">desktop-stack.config</span></div>
+                  <div class="visual-stack">
+                    <p class="visual-comment">// Cross-Platform</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Electron</span><span class="visual-tag">Tauri</span><span class="visual-tag">JavaFX</span></div>
+                    <p class="visual-comment">// Native Windows</p>
+                    <div class="visual-stack-row"><span class="visual-tag">.NET / WPF</span><span class="visual-tag">C#</span><span class="visual-tag">WinForms</span></div>
+                    <p class="visual-comment">// Performance</p>
+                    <div class="visual-stack-row"><span class="visual-tag">C++</span><span class="visual-tag">Java</span><span class="visual-tag">SQLite</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Panel 08: Enterprise Solutions ── -->
+          <div class="sp" aria-label="Enterprise Solutions">
+            <div class="sp-bg sp-bg-08" aria-hidden="true"></div>
+            <div class="sp-content">
+              <div class="sp-left">
+                <div class="sp-num mono">08 / 08</div>
+                <h2 class="sp-title">Enterprise<br>Solutions</h2>
+                <p class="sp-desc">Custom enterprise software, ERP integrations and end-to-end digital transformation. Deep technical expertise for the most complex enterprise challenges.</p>
+                <ul class="sp-list">
+                  <li>Custom ERP &amp; CRM Development</li>
+                  <li>Enterprise System Integration</li>
+                  <li>Digital Transformation Strategy</li>
+                  <li>SAP &amp; Oracle Integration</li>
+                  <li>Data Warehousing &amp; Business Intelligence</li>
+                </ul>
+                <div class="sp-tags">
+                  <span class="sp-tag">Java</span><span class="sp-tag">.NET</span><span class="sp-tag">SAP</span><span class="sp-tag">Oracle</span><span class="sp-tag">SQL Server</span>
+                </div>
+              </div>
+              <div class="sp-right" aria-hidden="true">
+                <div class="sp-visual">
+                  <div class="visual-header"><span class="visual-dot visual-dot-red"></span><span class="visual-dot visual-dot-yellow"></span><span class="visual-dot visual-dot-green"></span><span class="visual-filename">enterprise-stack.config</span></div>
+                  <div class="visual-stack">
+                    <p class="visual-comment">// Backend</p>
+                    <div class="visual-stack-row"><span class="visual-tag">Java / Spring</span><span class="visual-tag">.NET Core</span><span class="visual-tag">Microservices</span></div>
+                    <p class="visual-comment">// Enterprise Systems</p>
+                    <div class="visual-stack-row"><span class="visual-tag">SAP Integration</span><span class="visual-tag">Oracle</span><span class="visual-tag">SQL Server</span></div>
+                    <p class="visual-comment">// Integration</p>
+                    <div class="visual-stack-row"><span class="visual-tag">MQ / Kafka</span><span class="visual-tag">ESB</span><span class="visual-tag">REST / SOAP</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /track -->
+
+        <!-- Dot nav -->
+        <nav class="sp-dots" aria-label="Service panel navigation">
+          <button class="sp-dot active" data-panel="0" aria-label="Web Development"></button>
+          <button class="sp-dot" data-panel="1" aria-label="Mobile App Development"></button>
+          <button class="sp-dot" data-panel="2" aria-label="AI Solutions"></button>
+          <button class="sp-dot" data-panel="3" aria-label="Automation"></button>
+          <button class="sp-dot" data-panel="4" aria-label="Cloud Services"></button>
+          <button class="sp-dot" data-panel="5" aria-label="SaaS Development"></button>
+          <button class="sp-dot" data-panel="6" aria-label="Desktop Applications"></button>
+          <button class="sp-dot" data-panel="7" aria-label="Enterprise Solutions"></button>
+        </nav>
+
+        <div class="sp-scroll-hint" aria-hidden="true">
+          <span>Scroll to explore</span>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+
+      </div><!-- /pin -->
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="section" style="background:var(--surface);" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header" style="text-align:center;">
+          <div class="section-label label" style="justify-content:center; margin-bottom:1rem;">
+            <span style="width:32px;height:1px;background:var(--emerald);display:inline-block;"></span>
+            How We Work
+            <span style="width:32px;height:1px;background:var(--emerald);display:inline-block;"></span>
+          </div>
+          <h2 id="process-heading" class="display-lg">
+            Our <span class="text-emerald">Process</span>
+          </h2>
+          <p class="body-lg" style="max-width:500px; margin:1rem auto 0;">
+            A proven 5-step framework that takes your idea from concept to a live, scalable product.
+          </p>
+        </div>
+        <div class="process-steps" role="list">
+          <div class="process-step" role="listitem">
+            <div class="process-dot" aria-hidden="true">🔍</div>
+            <div class="process-num mono">01</div>
+            <h3 class="process-title">Discover</h3>
+            <p class="process-desc">Deep dive into your business, goals and technical requirements.</p>
+          </div>
+          <div class="process-step" role="listitem">
+            <div class="process-dot" aria-hidden="true">🎨</div>
+            <div class="process-num mono">02</div>
+            <h3 class="process-title">Design</h3>
+            <p class="process-desc">Create intuitive UI/UX designs and architecture blueprints.</p>
+          </div>
+          <div class="process-step" role="listitem">
+            <div class="process-dot" aria-hidden="true">⚙️</div>
+            <div class="process-num mono">03</div>
+            <h3 class="process-title">Develop</h3>
+            <p class="process-desc">Build with clean, tested, scalable code in agile sprints.</p>
+          </div>
+          <div class="process-step" role="listitem">
+            <div class="process-dot" aria-hidden="true">🚀</div>
+            <div class="process-num mono">04</div>
+            <h3 class="process-title">Deploy</h3>
+            <p class="process-desc">Launch with CI/CD pipelines, zero-downtime deployments.</p>
+          </div>
+          <div class="process-step" role="listitem">
+            <div class="process-dot" aria-hidden="true">🛡️</div>
+            <div class="process-num mono">05</div>
+            <h3 class="process-title">Support</h3>
+            <p class="process-desc">Ongoing maintenance, monitoring and continuous improvement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="section" aria-labelledby="cta-heading">
+      <div class="cta-bg-grid" aria-hidden="true"></div>
+      <div class="cta-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="cta-inner">
+          <div class="section-label label" style="justify-content:center; margin-bottom:1.5rem;">
+            <span style="width:32px;height:1px;background:var(--emerald);display:inline-block;"></span>
+            Let's Build Together
+            <span style="width:32px;height:1px;background:var(--emerald);display:inline-block;"></span>
+          </div>
+          <h2 id="cta-heading" class="display-lg">
+            Ready to Get<br /><span class="text-emerald">Started?</span>
+          </h2>
+          <p class="body-lg">
+            Tell us about your project and we'll put together a tailored proposal within 24 hours — no commitment required.
+          </p>
+          <div class="cta-buttons">
+            <a href="contact.html" class="btn btn-primary">Schedule a Consultation <span aria-hidden="true">→</span></a>
+            <a href="contact.html" class="btn btn-outline">Request a Proposal</a>
+          </div>
+          <div style="margin-top:3rem; display:flex; justify-content:center; flex-wrap:wrap; gap:2rem;">
+            <div style="text-align:center;">
+              <div style="font-size:0.75rem; color:var(--grey-2); margin-bottom:4px;">Email us</div>
+              <a href="mailto:contact@mrkinnovations.in" style="color:var(--emerald); font-size:0.9rem; font-weight:600;">contact@mrkinnovations.in</a>
+            </div>
+            <div style="width:1px; background:var(--border-dim);"></div>
+            <div style="text-align:center;">
+              <div style="font-size:0.75rem; color:var(--grey-2); margin-bottom:4px;">Location</div>
+              <span style="color:var(--white); font-size:0.9rem; font-weight:600;">Mysore, Karnataka, India</span>
+            </div>
+            <div style="width:1px; background:var(--border-dim);"></div>
+            <div style="text-align:center;">
+              <div style="font-size:0.75rem; color:var(--grey-2); margin-bottom:4px;">Response time</div>
+              <span style="color:var(--white); font-size:0.9rem; font-weight:600;">Within 24 hours</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-text">MRK <span>Innovations</span></div>
+          <p>Building the future of technology from Mysore, India. End-to-end solutions for startups and enterprises worldwide.</p>
+          <div class="footer-social" role="list">
+            <a href="#" class="social-link" aria-label="LinkedIn" role="listitem">in</a>
+            <a href="#" class="social-link" aria-label="Twitter / X" role="listitem">𝕏</a>
+            <a href="#" class="social-link" aria-label="GitHub" role="listitem">gh</a>
+            <a href="#" class="social-link" aria-label="Instagram" role="listitem">ig</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <nav class="footer-links" aria-label="Services links">
+            <a href="services.html">Web Development</a>
+            <a href="services.html">Mobile Apps</a>
+            <a href="services.html">AI Solutions</a>
+            <a href="services.html">Automation</a>
+            <a href="services.html">Cloud Services</a>
+            <a href="services.html">SaaS Development</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <nav class="footer-links" aria-label="Company links">
+            <a href="about.html">About Us</a>
+            <a href="about.html">Our Team</a>
+            <a href="#">Careers</a>
+            <a href="#">Blog</a>
+            <a href="#">Press</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <nav class="footer-links" aria-label="Contact links">
+            <a href="mailto:contact@mrkinnovations.in">contact@mrkinnovations.in</a>
+            <a href="#">+91 98XXX XXXXX</a>
+            <a href="#">Mysore, Karnataka</a>
+            <a href="#">India — 570001</a>
+            <a href="contact.html">Schedule a Call</a>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 <span>MRK Innovations Private Limited</span>. All rights reserved.</p>
+        <p>Made with <span>♥</span> in Mysore, India</p>
+        <div style="display:flex; gap:1.5rem;">
+          <a href="#" style="font-size:0.8rem; color:var(--grey-3);">Privacy Policy</a>
+          <a href="#" style="font-size:0.8rem; color:var(--grey-3);">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/animations.js" defer></script>
+  <script src="js/advanced-animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>
