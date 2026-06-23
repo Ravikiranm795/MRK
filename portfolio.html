@@ -1,0 +1,450 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MRK Innovations Portfolio — Real-world web apps, e-commerce platforms, and digital products built for clients across healthcare, retail, services, and creative industries." />
+  <meta name="keywords" content="MRK Innovations portfolio, client projects, web development Mysore, software agency work" />
+  <meta name="author" content="MRK Innovations" />
+  <meta property="og:site_name" content="MRK Innovations" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Our Work — MRK Innovations" />
+  <meta property="og:description" content="10 live client projects across healthcare, e-commerce, education, engineering, hospitality, and creative industries — built by MRK Innovations, Mysore." />
+  <meta property="og:image" content="assets/logo/mrk-logo-white.png" />
+  <link rel="icon" type="image/png" href="assets/logo/mrk-logo-icon.png" />
+  <title>Our Work — MRK Innovations | Innovation Without Boundaries</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header id="navbar" role="banner">
+    <div class="container">
+      <nav class="nav-inner" aria-label="Main navigation">
+        <a href="index.html" class="nav-logo" aria-label="MRK Innovations home">
+          <img src="assets/logo/mrk-logo-white.png" alt="MRK Innovations" class="nav-logo-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="nav-logo-text" style="display:none;">MRK <span>Innovations</span></span>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div style="display:flex; align-items:center; gap:1rem;">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">
+            <span class="theme-toggle-icon">☀️</span>
+          </button>
+          <a href="contact.html" class="btn btn-primary nav-cta">Get a Free Consultation</a>
+          <button class="nav-hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+    <a href="index.html" class="nav-link mobile-nav-link display-md">Home</a>
+    <a href="about.html" class="nav-link mobile-nav-link display-md">About</a>
+    <a href="services.html" class="nav-link mobile-nav-link display-md">Services</a>
+    <a href="portfolio.html" class="nav-link mobile-nav-link display-md">Portfolio</a>
+    <a href="contact.html" class="nav-link mobile-nav-link display-md">Contact</a>
+    <a href="contact.html" class="btn btn-primary mobile-nav-link">Get a Free Consultation</a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-labelledby="portfolio-heading">
+      <div class="page-hero-bg" aria-hidden="true"></div>
+      <div class="page-hero-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="page-hero-content">
+          <div class="page-hero-badge">
+            <span style="width:5px;height:5px;background:var(--emerald);border-radius:50%;display:inline-block;" aria-hidden="true"></span>
+            10 Live Client Projects
+          </div>
+          <h1 id="portfolio-heading" class="display-xl page-hero-title" style="max-width:900px; margin-bottom:1.5rem;">
+            Work That Speaks<br /><span class="text-emerald">For Itself</span>
+          </h1>
+          <p class="body-lg page-hero-subtitle" style="max-width:560px;">
+            Real products, real businesses, real impact. From healthcare platforms to e-commerce stores — every project ships with the same obsession for quality.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO GRID -->
+    <section id="portfolio-main" class="section" aria-label="Client projects">
+      <div class="container">
+
+        <!-- Filter -->
+        <div class="portfolio-filters" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="web">Web Development</button>
+          <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+          <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+          <button class="filter-btn" data-filter="creative">Creative</button>
+          <button class="filter-btn" data-filter="education">Education</button>
+          <button class="filter-btn" data-filter="engineering">Engineering</button>
+          <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+        </div>
+
+        <!-- Grid -->
+        <div class="portfolio-grid" role="list">
+
+          <!-- 01 NexGenHealth -->
+          <a href="https://nexgenhealth.solutions" target="_blank" rel="noopener noreferrer"
+             class="portfolio-card glass-card reveal" role="listitem"
+             data-categories="web healthcare"
+             aria-label="NexGenHealth — opens in new tab">
+            <div class="portfolio-preview preview-health" aria-hidden="true">
+              <span class="portfolio-preview-num">01</span>
+              <span class="portfolio-preview-label">NEXGEN</span>
+              <span class="portfolio-preview-type">nexgenhealth.solutions</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-tags">
+                <span class="portfolio-tag">Healthcare</span>
+                <span class="portfolio-tag">Web Development</span>
+              </div>
+              <h3 class="portfolio-title">NexGenHealth</h3>
+              <p class="portfolio-desc">Educational platform for mind-body medicine and coherence science, serving healthcare professionals and corporate groups with CME-accredited courses and live sessions.</p>
+              <span class="portfolio-cta">Visit Live Site →</span>
+            </div>
+          </a>
+
+          <!-- 02 Motosouls Mysuru -->
+          <a href="https://motosoulsmysuru.com" target="_blank" rel="noopener noreferrer"
+             class="portfolio-card glass-card reveal" role="listitem"
+             data-categories="web ecommerce"
+             aria-label="Motosouls Mysuru — opens in new tab">
+            <div class="portfolio-preview preview-moto" aria-hidden="true">
+              <span class="portfolio-preview-num">02</span>
+              <span class="portfolio-preview-label">MOTO</span>
+              <span class="portfolio-preview-type">motosoulsmysuru.com</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-tags">
+                <span class="portfolio-tag">E-Commerce</span>
+                <span class="portfolio-tag">Web Development</span>
+              </div>
+              <h3 class="portfolio-title">Motosouls Mysuru</h3>
+              <p class="portfolio-desc">Full-featured e-commerce store for motorcycle accessories and riding gear, featuring 20+ bike brands and a seamless product discovery experience for riders across India.</p>
+              <span class="portfolio-cta">Visit Live Site →</span>
+            </div>
+          </a>
+
+          <!-- 03 Bylis Electric -->
+          <a href="https://byliselectric.com" target="_blank" rel="noopener noreferrer"
+             class="portfolio-card glass-card reveal" role="listitem"
+             data-categories="web"
+             aria-label="Bylis Electric — opens in new tab">
+            <div class="portfolio-preview preview-electric" aria-hidden="true">
+              <span class="portfolio-preview-num">03</span>
+              <span class="portfolio-preview-label">BYLIS</span>
+              <span class="portfolio-preview-type">byliselectric.com</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-tags">
+                <span class="portfolio-tag">Web Development</span>
+                <span class="portfolio-tag">Business</span>
+              </div>
+              <h3 class="portfolio-title">Bylis Electric</h3>
+              <p class="portfolio-desc">Professional web presence for a licensed US electrical contractor specialising in panel upgrades, EV charger installations, and home electrical safety inspections.</p>
+              <span class="portfolio-cta">Visit Live Site →</span>
+            </div>
+          </a>
+
+          <!-- 04 Nakhsha -->
+          <a href="https://nakhsha.in" target="_blank" rel="noopener noreferrer"
+             class="portfolio-card glass-card reveal" role="listitem"
+             data-categories="web"
+             aria-label="Nakhsha — opens in new tab">
+            <div class="portfolio-preview preview-arch" aria-hidden="true">
+              <span class="portfolio-preview-num">04</span>
+              <span class="portfolio-preview-label">NAKHSHA</span>
+              <span class="portfolio-preview-type">nakhsha.in</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-tags">
+                <span class="portfolio-tag">Web Development</span>
+                <span class="portfolio-tag">Architecture</span>
+              </div>
+              <h3 class="portfolio-title">Nakhsha</h3>
+              <p class="portfolio-desc">Architecture and interior design platform helping clients explore, plan, and visualise their spaces — from initial concept to complete execution.</p>
+              <span class="portfolio-cta">Visit Live Site →</span>
+            </div>
+          </a>
+
+          <!-- 05 Preventive Genomics -->
+          <a href="https://preventivegx.com" target="_blank" rel="noopener noreferrer"
+             class="portfolio-card glass-card reveal" role="listitem"
+             data-categories="web healthcare"
+             aria-label="Preventive Genomics — opens in new tab">
+            <div class="portfolio-preview preview-genomics" aria-hidden="true">
+              <span class="portfolio-preview-num">05</span>
+              <span class="portfolio-preview-label">GENOMICS</span>
+              <span class="portfolio-preview-type">preventivegx.com</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-tags">
+                <span class="portfolio-tag">Healthcare</span>
+                <span class="portfolio-tag">Web Development</span>
+              </div>
+              <h3 class="portfolio-title">Preventive Genomics</h3>
+              <p class="portfolio-desc">Advanced molecular diagnostics platform leveraging NGS and PCR technologies for early detection of genetic disorders, infectious diseases, and hereditary conditions.</p>
+              <span class="portfolio-cta">Visit Live Site →</span>
+            </div>
+          </a>
+
+          <!-- 06 Qurativity -->
+          <a href="https://qurativity.com" target="_blank" rel="noopener noreferrer"
+             class="portfolio-card glass-card reveal" role="listitem"
+             data-categories="web creative"
+             aria-label="Qurativity Media — opens in new tab">
+            <div class="portfolio-preview preview-creative" aria-hidden="true">
+              <span class="portfolio-preview-num">06</span>
+              <span class="portfolio-preview-label">QURATIVITY</span>
+              <span class="portfolio-preview-type">qurativity.com</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-tags">
+                <span class="portfolio-tag">Web Development</span>
+                <span class="portfolio-tag">Mobile App</span>
+              </div>
+              <h3 class="portfolio-title">Qurativity Media</h3>
+              <p class="portfolio-desc">Creative agency platform for brand management, digital marketing, UI/UX design, and event management — paired with a custom Android mobile application.</p>
+              <span class="portfolio-cta">Visit Live Site →</span>
+            </div>
+          </a>
+
+          <!-- 07 Lens of Light Studios -->
+          <a href="https://lensoflightstudios.in" target="_blank" rel="noopener noreferrer"
+             class="portfolio-card glass-card reveal" role="listitem"
+             data-categories="web creative"
+             aria-label="Lens of Light Studios — opens in new tab">
+            <div class="portfolio-preview preview-photo" aria-hidden="true">
+              <span class="portfolio-preview-num">07</span>
+              <span class="portfolio-preview-label">LENS</span>
+              <span class="portfolio-preview-type">lensoflightstudios.in</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-tags">
+                <span class="portfolio-tag">Web Development</span>
+                <span class="portfolio-tag">Photography</span>
+              </div>
+              <h3 class="portfolio-title">Lens of Light Studios</h3>
+              <p class="portfolio-desc">Immersive portfolio website for a Mysuru photography studio capturing weddings, events, and cinematic moments — with over a decade of artistry behind the lens.</p>
+              <span class="portfolio-cta">Visit Live Site →</span>
+            </div>
+          </a>
+
+
+          <!-- 08 Wordsworth Academy -->
+          <a href="http://wordsworthacademy.com" target="_blank" rel="noopener noreferrer"
+             class="portfolio-card glass-card reveal" role="listitem"
+             data-categories="web education"
+             aria-label="Wordsworth Academy — opens in new tab">
+            <div class="portfolio-preview preview-edu" aria-hidden="true">
+              <span class="portfolio-preview-num">08</span>
+              <span class="portfolio-preview-label">WORDS</span>
+              <span class="portfolio-preview-type">wordsworthacademy.com</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-tags">
+                <span class="portfolio-tag">Education</span>
+                <span class="portfolio-tag">Web Development</span>
+              </div>
+              <h3 class="portfolio-title">Wordsworth Academy</h3>
+              <p class="portfolio-desc">A digital home for an educational institution committed to academic excellence, holistic development, and equipping students with skills for a competitive future.</p>
+              <span class="portfolio-cta">Visit Live Site →</span>
+            </div>
+          </a>
+
+          <!-- 09 Wave Civil LLC -->
+          <a href="https://wavecivil.com" target="_blank" rel="noopener noreferrer"
+             class="portfolio-card glass-card reveal" role="listitem"
+             data-categories="web engineering"
+             aria-label="Wave Civil LLC — opens in new tab">
+            <div class="portfolio-preview preview-civil" aria-hidden="true">
+              <span class="portfolio-preview-num">09</span>
+              <span class="portfolio-preview-label">WAVE</span>
+              <span class="portfolio-preview-type">wavecivil.com</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-tags">
+                <span class="portfolio-tag">Engineering</span>
+                <span class="portfolio-tag">Web Development</span>
+              </div>
+              <h3 class="portfolio-title">Wave Civil LLC</h3>
+              <p class="portfolio-desc">Minority-owned civil engineering consultancy delivering stormwater management, water infrastructure design, and site civil engineering for public and private sectors in the DC metro area.</p>
+              <span class="portfolio-cta">Visit Live Site →</span>
+            </div>
+          </a>
+
+          <!-- 10 Jayasvi Inn -->
+          <a href="https://jayasviinn.com" target="_blank" rel="noopener noreferrer"
+             class="portfolio-card glass-card reveal" role="listitem"
+             data-categories="web hospitality"
+             aria-label="Jayasvi Inn — opens in new tab">
+            <div class="portfolio-preview preview-hotel" aria-hidden="true">
+              <span class="portfolio-preview-num">10</span>
+              <span class="portfolio-preview-label">JAYASVI</span>
+              <span class="portfolio-preview-type">jayasviinn.com</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-tags">
+                <span class="portfolio-tag">Hospitality</span>
+                <span class="portfolio-tag">Web Development</span>
+              </div>
+              <h3 class="portfolio-title">Jayasvi Inn</h3>
+              <p class="portfolio-desc">A serene Coorg homestay retreat nestled among coffee plantations, offering luxury rooms, guided nature experiences, and easy access to Abbey Falls and local attractions.</p>
+              <span class="portfolio-cta">Visit Live Site →</span>
+            </div>
+          </a>
+
+        </div>      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="section" aria-labelledby="cta-heading">
+      <div class="cta-bg-grid" aria-hidden="true"></div>
+      <div class="cta-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="cta-inner">
+          <div class="section-label label" style="justify-content:center; margin-bottom:1.5rem;">
+            <span style="width:32px;height:1px;background:var(--emerald);display:inline-block;"></span>
+            Your Project, Next
+            <span style="width:32px;height:1px;background:var(--emerald);display:inline-block;"></span>
+          </div>
+          <h2 id="cta-heading" class="display-lg">
+            Ready to Build<br /><span class="text-emerald">Something Extraordinary?</span>
+          </h2>
+          <p class="body-lg">
+            Your idea deserves to be number 11 on this list. Let's talk about what we can build together.
+          </p>
+          <div class="cta-buttons">
+            <a href="contact.html" class="btn btn-primary">Start a Project <span aria-hidden="true">→</span></a>
+            <a href="services.html" class="btn btn-outline">Explore Our Services</a>
+          </div>
+          <div style="margin-top:3rem; display:flex; justify-content:center; flex-wrap:wrap; gap:2rem;">
+            <div style="text-align:center;">
+              <div style="font-size:0.75rem; color:var(--grey-2); margin-bottom:4px;">Email us</div>
+              <a href="mailto:mrkinnovation7@gmail.com" style="color:var(--emerald); font-size:0.9rem; font-weight:600;">mrkinnovation7@gmail.com</a>
+            </div>
+            <div style="width:1px; background:var(--border-dim);"></div>
+            <div style="text-align:center;">
+              <div style="font-size:0.75rem; color:var(--grey-2); margin-bottom:4px;">Call us</div>
+              <a href="tel:+918496010656" style="color:var(--emerald); font-size:0.9rem; font-weight:600;">+91 84960 10656</a>
+            </div>
+            <div style="width:1px; background:var(--border-dim);"></div>
+            <div style="text-align:center;">
+              <div style="font-size:0.75rem; color:var(--grey-2); margin-bottom:4px;">Response time</div>
+              <span style="color:var(--white); font-size:0.9rem; font-weight:600;">Within 24 hours</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-text">MRK <span>Innovations</span></div>
+          <p>Building the future of technology from Mysore, India. End-to-end solutions for startups and enterprises worldwide.</p>
+          <div class="footer-social" role="list">
+            <a href="https://www.linkedin.com/in/mrk-innovations-863a95418" class="social-link" aria-label="LinkedIn" role="listitem" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social/linkedin.svg" alt=""></a>
+            <a href="https://www.facebook.com/profile.php?id=61591282379474" class="social-link" aria-label="Facebook" role="listitem" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social/facebook.svg" alt=""></a>
+            <a href="https://www.instagram.com/mrkinnvovations7" class="social-link" aria-label="Instagram" role="listitem" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social/instagram.svg" alt=""></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <nav class="footer-links" aria-label="Services links">
+            <a href="services.html">Web Development</a>
+            <a href="services.html">Mobile Apps</a>
+            <a href="services.html">AI Solutions</a>
+            <a href="services.html">Automation</a>
+            <a href="services.html">Cloud Services</a>
+            <a href="services.html">SaaS Development</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <nav class="footer-links" aria-label="Company links">
+            <a href="about.html">About Us</a>
+            <a href="about.html">Our Team</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="#">Careers</a>
+            <a href="#">Blog</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <nav class="footer-links" aria-label="Contact links">
+            <a href="mailto:mrkinnovation7@gmail.com">mrkinnovation7@gmail.com</a>
+            <a href="tel:+918496010656">+91 84960 10656</a>
+            <a href="#">Mysore, Karnataka</a>
+            <a href="#">India — 570001</a>
+            <a href="contact.html">Schedule a Call</a>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&#169; 2026 <span>MRK Innovations Private Limited</span>. All rights reserved.</p>
+        <p>Made with <span>&#9829;</span> in Mysore, India</p>
+        <div style="display:flex; gap:1.5rem;">
+          <a href="#" style="font-size:0.8rem; color:var(--grey-3);">Privacy Policy</a>
+          <a href="#" style="font-size:0.8rem; color:var(--grey-3);">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/animations.js" defer></script>
+  <script src="js/advanced-animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var btns = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('.portfolio-card');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          btns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var filter = btn.dataset.filter;
+          cards.forEach(function (card) {
+            var cats = card.dataset.categories || '';
+            if (filter === 'all' || cats.indexOf(filter) !== -1) {
+              card.classList.remove('pf-hidden');
+            } else {
+              card.classList.add('pf-hidden');
+            }
+          });
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,4 +1,4 @@
-/* ═══════════════════════════════════════════
+﻿/* ═══════════════════════════════════════════
    MRK INNOVATIONS — ADVANCED GSAP ANIMATIONS
    Cursor Tilt · Text Scramble · Directional Header
    Swipe Slider · Flip Cards · Card Tilt
@@ -276,6 +276,49 @@
       initHeadingScramble();
     }
 
+    // ── PORTFOLIO PAGE ────────────────────────
+    if (path === 'portfolio.html') {
+      initHeadingScramble();
+      ioReveal('.portfolio-card', { scale: 0.95, stagger: 0.06 });
+
+      document.querySelectorAll('.portfolio-card').forEach(card => {
+        // Inject cursor-shine overlay
+        const shine = document.createElement('div');
+        shine.className = 'portfolio-tilt-shine';
+        shine.setAttribute('aria-hidden', 'true');
+        card.appendChild(shine);
+
+        // GSAP perspective — quickTo for 60fps mousemove
+        gsap.set(card, { transformPerspective: 900 });
+        const MAX = 12;
+        const rotX = gsap.quickTo(card, 'rotateX', { duration: 0.45, ease: 'power3.out' });
+        const rotY = gsap.quickTo(card, 'rotateY', { duration: 0.45, ease: 'power3.out' });
+
+        card.addEventListener('mousemove', e => {
+          const r   = card.getBoundingClientRect();
+          const xPct = (e.clientX - r.left) / r.width;
+          const yPct = (e.clientY - r.top)  / r.height;
+          rotY((xPct - 0.5) * MAX * 2);
+          rotX(-(yPct - 0.5) * MAX * 2);
+          // Radial highlight tracks the cursor exactly
+          shine.style.background =
+            `radial-gradient(circle at ${xPct * 100}% ${yPct * 100}%, rgba(255,255,255,0.09) 0%, transparent 60%)`;
+        });
+
+        card.addEventListener('mouseenter', () => {
+          gsap.to(card,  { y: -8, duration: 0.4, ease: 'power3.out' });
+          gsap.to(shine, { opacity: 1, duration: 0.3 });
+        });
+
+        card.addEventListener('mouseleave', () => {
+          // quickTo snaps the rotation; the to() spring bounces it home
+          rotX(0); rotY(0);
+          gsap.to(card,  { y: 0, rotateX: 0, rotateY: 0, duration: 1.4, ease: 'elastic.out(1, 0.4)' });
+          gsap.to(shine, { opacity: 0, duration: 0.5 });
+        });
+      });
+    }
+
     // ── PAGE HERO ENTRANCE (about, services, contact) ──
     if (path !== 'index.html' && path !== '') {
       const badge = document.querySelector('.page-hero-badge');
@@ -294,4 +337,76 @@
     }
 
   });
+})();
+
+
+/* ═══════════════════════════════════════════
+   FOUNDERS CAROUSEL — mobile one-at-a-time
+   Activates below 640px; degrades to grid above.
+═══════════════════════════════════════════ */
+(function () {
+  function initFoundersCarousel() {
+    const track = document.querySelector('.founders-track');
+    if (!track) return;
+
+    const grid  = track.querySelector('.founders-grid');
+    const dots  = Array.from(document.querySelectorAll('.founder-dot'));
+    const total = dots.length;
+    let current = 0;
+    let startX  = 0;
+    let active  = false;
+
+    const mq = window.matchMedia('(max-width: 640px)');
+
+    function activate(on) {
+      active = on;
+      if (!on) {
+        grid.style.transform = '';
+        dots.forEach(d => d.classList.toggle('active', false));
+        dots[0].classList.add('active');
+      } else {
+        goTo(current);
+      }
+    }
+
+    function goTo(idx) {
+      current = ((idx % total) + total) % total;
+      grid.style.transform = 'translateX(-' + current * 100 + '%)';
+      dots.forEach(function (d, i) {
+        d.classList.toggle('active', i === current);
+        d.setAttribute('aria-selected', i === current ? 'true' : 'false');
+      });
+    }
+
+    dots.forEach(function (dot, i) {
+      dot.addEventListener('click', function () { if (active) goTo(i); });
+    });
+
+    /* Touch / pointer swipe */
+    grid.addEventListener('touchstart', function (e) {
+      startX = e.touches[0].clientX;
+    }, { passive: true });
+
+    grid.addEventListener('touchend', function (e) {
+      if (!active) return;
+      var diff = startX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 44) goTo(current + (diff > 0 ? 1 : -1));
+    }, { passive: true });
+
+    /* Keyboard inside the carousel */
+    track.addEventListener('keydown', function (e) {
+      if (!active) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); goTo(current + 1); }
+      if (e.key === 'ArrowLeft')  { e.preventDefault(); goTo(current - 1); }
+    });
+
+    mq.addEventListener('change', function (e) { activate(e.matches); });
+    activate(mq.matches);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFoundersCarousel);
+  } else {
+    initFoundersCarousel();
+  }
 })();

@@ -1,337 +1,732 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Contact MRK Innovations ‚Äî Schedule a free consultation, request a proposal, or ask us anything. Mysore, Karnataka, India." />
-  <meta name="keywords" content="contact MRK Innovations, hire developers Mysore, tech consultation India, software development quote" />
-  <meta name="author" content="MRK Innovations" />
-  <meta property="og:site_name" content="MRK Innovations" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Contact ‚Äî MRK Innovations" />
-  <meta property="og:description" content="Let's build something extraordinary together. Reach out and get a free consultation within 24 hours." />
-  <title>Contact ‚Äî MRK Innovations | Innovation Without Boundaries</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact MRK Innovations ó Schedule a free consultation, request a proposal, or ask us anything. Mysore, Karnataka, India."
+    />
+    <meta
+      name="keywords"
+      content="contact MRK Innovations, hire developers Mysore, tech consultation India, software development quote"
+    />
+    <meta name="author" content="MRK Innovations" />
+    <meta property="og:site_name" content="MRK Innovations" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact ó MRK Innovations" />
+    <meta
+      property="og:description"
+      content="Let's build something extraordinary together. Reach out and get a free consultation within 24 hours."
+    />
+    <title>Contact ó MRK Innovations | Innovation Without Boundaries</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
 
+    <meta property="og:image" content="assets/logo/mrk-logo-white.png" />
+  <link rel="icon" type="image/png" href="assets/logo/mrk-logo-icon.png" />
   <link rel="stylesheet" href="css/style.css" />
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+      defer
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+      defer
+    ></script>
+  </head>
+  <body>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-follower" aria-hidden="true"></div>
 
-</head>
-<body>
-
-  <div class="cursor" aria-hidden="true"></div>
-  <div class="cursor-follower" aria-hidden="true"></div>
-
-  <!-- NAVBAR -->
-  <header id="navbar" role="banner">
-    <div class="container">
-      <nav class="nav-inner" aria-label="Main navigation">
-        <a href="index.html" class="nav-logo" aria-label="MRK Innovations home">
-          <img src="assets/logo/mrk-logo-white.png" alt="MRK Innovations" class="nav-logo-img"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-          <span class="nav-logo-text" style="display:none;">MRK <span>Innovations</span></span>
-        </a>
-        <ul class="nav-links" role="list">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="about.html" class="nav-link">About</a></li>
-          <li><a href="services.html" class="nav-link">Services</a></li>
-          <li><a href="contact.html" class="nav-link active">Contact</a></li>
-        </ul>
-        <div style="display:flex; align-items:center; gap:1rem;">
-          <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">
-            <span class="theme-toggle-icon">‚òÄÔ∏è</span>
-          </button>
-          <a href="contact.html" class="btn btn-primary nav-cta">Get a Free Consultation</a>
-          <button class="nav-hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
-            <span></span><span></span><span></span>
-          </button>
-        </div>
-      </nav>
-    </div>
-  </header>
-
-  <!-- MOBILE MENU -->
-  <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
-    <a href="index.html" class="nav-link mobile-nav-link display-md">Home</a>
-    <a href="about.html" class="nav-link mobile-nav-link display-md">About</a>
-    <a href="services.html" class="nav-link mobile-nav-link display-md">Services</a>
-    <a href="contact.html" class="nav-link mobile-nav-link display-md">Contact</a>
-    <a href="contact.html" class="btn btn-primary mobile-nav-link">Get a Free Consultation</a>
-  </nav>
-
-  <main id="main-content">
-
-    <!-- PAGE HERO -->
-    <section class="page-hero" aria-labelledby="contact-page-heading">
-      <div class="page-hero-bg" aria-hidden="true"></div>
-      <div class="page-hero-glow" aria-hidden="true"></div>
+    <!-- NAVBAR -->
+    <header id="navbar" role="banner">
       <div class="container">
-        <div class="page-hero-content">
-          <div class="page-hero-badge">
-            <span style="width:5px;height:5px;background:var(--emerald);border-radius:50%;display:inline-block;" aria-hidden="true"></span>
-            Free Consultation ‚Äî 24-hour response
+        <nav class="nav-inner" aria-label="Main navigation">
+          <a
+            href="index.html"
+            class="nav-logo"
+            aria-label="MRK Innovations home"
+          >
+            <img
+              src="assets/logo/mrk-logo-white.png"
+              alt="MRK Innovations"
+              class="nav-logo-img"
+              onerror="
+                this.style.display = 'none';
+                this.nextElementSibling.style.display = 'block';
+              "
+            />
+            <span class="nav-logo-text" style="display: none"
+              >MRK <span>Innovations</span></span
+            >
+          </a>
+          <ul class="nav-links" role="list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="contact.html" class="nav-link active">Contact</a></li>
+          </ul>
+          <div style="display: flex; align-items: center; gap: 1rem">
+            <button
+              class="theme-toggle"
+              id="themeToggle"
+              aria-label="Toggle light/dark theme"
+            >
+              <span class="theme-toggle-icon">??</span>
+            </button>
+            <a href="contact.html" class="btn btn-primary nav-cta"
+              >Get a Free Consultation</a
+            >
+            <button
+              class="nav-hamburger"
+              id="hamburger"
+              aria-label="Toggle mobile menu"
+              aria-expanded="false"
+            >
+              <span></span><span></span><span></span>
+            </button>
           </div>
-          <h1 id="contact-page-heading" class="display-xl page-hero-title" style="max-width:900px; margin-bottom:1.5rem;">
-            Let's Build Something<br /><span class="text-emerald">Extraordinary</span>
-          </h1>
-          <p class="body-lg page-hero-subtitle" style="max-width:560px;">
-            Tell us about your project and we'll come back with a tailored proposal ‚Äî no commitment, no pressure. Just a conversation.
+        </nav>
+      </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+      <a href="index.html" class="nav-link mobile-nav-link display-md">Home</a>
+      <a href="about.html" class="nav-link mobile-nav-link display-md">About</a>
+      <a href="services.html" class="nav-link mobile-nav-link display-md"
+        >Services</a
+      >
+      <a href="contact.html" class="nav-link mobile-nav-link display-md"
+        >Contact</a
+      >
+      <a href="contact.html" class="btn btn-primary mobile-nav-link"
+        >Get a Free Consultation</a
+      >
+    </nav>
+
+    <main id="main-content">
+      <!-- PAGE HERO -->
+      <section class="page-hero" aria-labelledby="contact-page-heading">
+        <div class="page-hero-bg" aria-hidden="true"></div>
+        <div class="page-hero-glow" aria-hidden="true"></div>
+        <div class="container">
+          <div class="page-hero-content">
+            <div class="page-hero-badge">
+              <span
+                style="
+                  width: 5px;
+                  height: 5px;
+                  background: var(--emerald);
+                  border-radius: 50%;
+                  display: inline-block;
+                "
+                aria-hidden="true"
+              ></span>
+              Free Consultation ó 24-hour response
+            </div>
+            <h1
+              id="contact-page-heading"
+              class="display-xl page-hero-title"
+              style="max-width: 900px; margin-bottom: 1.5rem"
+            >
+              Let's Build Something<br /><span class="text-emerald"
+                >Extraordinary</span
+              >
+            </h1>
+            <p class="body-lg page-hero-subtitle" style="max-width: 560px">
+              Tell us about your project and we'll come back with a tailored
+              proposal ó no commitment, no pressure. Just a conversation.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section
+        id="contact-main"
+        class="section"
+        aria-labelledby="contact-form-heading"
+      >
+        <div class="container">
+          <div class="contact-layout">
+            <!-- FORM COLUMN -->
+            <div>
+              <div class="glass-card" style="padding: 3rem">
+                <!-- Success state -->
+                <div
+                  id="form-success-card"
+                  class="form-success-card"
+                  role="status"
+                  aria-live="polite"
+                >
+                  <div
+                    style="
+                      width: 64px;
+                      height: 64px;
+                      border-radius: 50%;
+                      background: rgba(33, 241, 168, 0.12);
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      margin: 0 auto 1.5rem;
+                      font-size: 2rem;
+                    "
+                    aria-hidden="true"
+                  >
+                    ?
+                  </div>
+                  <h3
+                    style="
+                      color: var(--emerald);
+                      margin-bottom: 0.75rem;
+                      font-size: 1.5rem;
+                    "
+                  >
+                    Message Sent!
+                  </h3>
+                  <p style="color: var(--grey-2); margin-bottom: 1.5rem">
+                    We've received your message and will get back to you within
+                    24 hours at the email you provided.
+                  </p>
+                  <button
+                    class="btn btn-outline"
+                    id="send-another-btn"
+                    type="button"
+                  >
+                    Send Another Message
+                  </button>
+                </div>
+
+                <!-- Form -->
+                <form
+                  id="contact-form"
+                  novalidate
+                  aria-labelledby="contact-form-heading"
+                >
+                  <h2
+                    id="contact-form-heading"
+                    style="
+                      font-size: 1.3rem;
+                      font-weight: 700;
+                      margin-bottom: 2rem;
+                      color: var(--white);
+                    "
+                  >
+                    Start a Conversation
+                  </h2>
+
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 1fr 1fr;
+                      gap: 0 1.25rem;
+                    "
+                  >
+                    <div class="form-group">
+                      <label class="form-label" for="name"
+                        >Full Name
+                        <span style="color: var(--emerald)" aria-hidden="true"
+                          >*</span
+                        ></label
+                      >
+                      <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        class="form-input"
+                        placeholder="Ravikiran M"
+                        autocomplete="name"
+                        required
+                        aria-required="true"
+                        aria-describedby="name-error"
+                      />
+                      <span class="form-error-msg" id="name-error" role="alert"
+                        >Please enter your full name.</span
+                      >
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="email"
+                        >Email Address
+                        <span style="color: var(--emerald)" aria-hidden="true"
+                          >*</span
+                        ></label
+                      >
+                      <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        class="form-input"
+                        placeholder="you@company.com"
+                        autocomplete="email"
+                        required
+                        aria-required="true"
+                        aria-describedby="email-error"
+                      />
+                      <span class="form-error-msg" id="email-error" role="alert"
+                        >Please enter a valid email address.</span
+                      >
+                    </div>
+                  </div>
+
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 1fr 1fr;
+                      gap: 0 1.25rem;
+                    "
+                  >
+                    <div class="form-group">
+                      <label class="form-label" for="company"
+                        >Company / Organisation</label
+                      >
+                      <input
+                        type="text"
+                        id="company"
+                        name="company"
+                        class="form-input"
+                        placeholder="Acme Corp"
+                        autocomplete="organization"
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="phone">Phone Number</label>
+                      <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        class="form-input"
+                        placeholder="+91 84960 10656"
+                        autocomplete="tel"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="service"
+                      >Service You're Interested In
+                      <span style="color: var(--emerald)" aria-hidden="true"
+                        >*</span
+                      ></label
+                    >
+                    <select
+                      id="service"
+                      name="service"
+                      class="form-select"
+                      required
+                      aria-required="true"
+                      aria-describedby="service-error"
+                    >
+                      <option value="" disabled selected>
+                        Select a serviceÖ
+                      </option>
+                      <option value="web">Web Development</option>
+                      <option value="mobile">Mobile App Development</option>
+                      <option value="ai">AI Solutions</option>
+                      <option value="automation">Automation</option>
+                      <option value="cloud">Cloud Services</option>
+                      <option value="saas">SaaS Development</option>
+                      <option value="desktop">Desktop Applications</option>
+                      <option value="enterprise">Enterprise Solutions</option>
+                      <option value="other">Other / Not Sure Yet</option>
+                    </select>
+                    <span class="form-error-msg" id="service-error" role="alert"
+                      >Please select a service.</span
+                    >
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="budget"
+                      >Estimated Budget</label
+                    >
+                    <select id="budget" name="budget" class="form-select">
+                      <option value="" disabled selected>
+                        Select a budget rangeÖ
+                      </option>
+                      <option value="under5">Under ?5 Lakhs</option>
+                      <option value="5to20">?5 ñ ?20 Lakhs</option>
+                      <option value="20to50">?20 ñ ?50 Lakhs</option>
+                      <option value="50plus">?50 Lakhs+</option>
+                      <option value="discuss">Let's discuss</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="message"
+                      >Tell Us About Your Project
+                      <span style="color: var(--emerald)" aria-hidden="true"
+                        >*</span
+                      ></label
+                    >
+                    <textarea
+                      id="message"
+                      name="message"
+                      class="form-textarea"
+                      rows="5"
+                      placeholder="Briefly describe what you're building, the problem you're solving, or what you need help withÖ"
+                      required
+                      aria-required="true"
+                      aria-describedby="message-error"
+                    ></textarea>
+                    <span class="form-error-msg" id="message-error" role="alert"
+                      >Please describe your project (at least 20
+                      characters).</span
+                    >
+                  </div>
+
+                  <button
+                    type="submit"
+                    class="btn btn-primary"
+                    style="
+                      width: 100%;
+                      justify-content: center;
+                      margin-top: 0.5rem;
+                    "
+                    id="submit-btn"
+                  >
+                    <span id="submit-btn-text">Send Message</span>
+                    <span aria-hidden="true">?</span>
+                  </button>
+
+                  <p
+                    style="
+                      font-size: 0.75rem;
+                      color: var(--grey-3);
+                      margin-top: 1rem;
+                      text-align: center;
+                    "
+                  >
+                    We respond within 24 hours. No spam, no cold calls.
+                  </p>
+                </form>
+              </div>
+            </div>
+
+            <!-- INFO COLUMN -->
+            <div class="contact-info-col">
+              <div class="glass-card info-card" style="margin-bottom: 1rem">
+                <div class="info-card-icon" aria-hidden="true">
+                  <img src="assets/icons/contact/email.svg" alt="" />
+                </div>
+                <div>
+                  <div class="info-card-label">Email Us</div>
+                  <a
+                    href="mailto:mrkinnovation7@gmail.com"
+                    class="info-card-value"
+                    >mrkinnovation7@gmail.com</a
+                  >
+                  <p class="info-card-sub">
+                    We respond within 24 hours on business days.
+                  </p>
+                </div>
+              </div>
+
+              <div class="glass-card info-card" style="margin-bottom: 1rem">
+                <div class="info-card-icon" aria-hidden="true">
+                  <img src="assets/icons/contact/phone.svg" alt="" />
+                </div>
+                <div>
+                  <div class="info-card-label">Call Us</div>
+                  <a href="tel:+918496010656" class="info-card-value"
+                    >+91 84960 10656</a
+                  >
+                  <p class="info-card-sub">MonñFri, 9 AM ñ 7 PM IST</p>
+                </div>
+              </div>
+
+              <div class="glass-card info-card" style="margin-bottom: 1rem">
+                <div class="info-card-icon" aria-hidden="true">
+                  <img src="assets/icons/contact/location.svg" alt="" />
+                </div>
+                <div>
+                  <div class="info-card-label">Our Location</div>
+                  <div class="info-card-value">Mysore, Karnataka</div>
+                  <p class="info-card-sub">
+                    India ó 570001. Remote-first, serving clients worldwide.
+                  </p>
+                </div>
+              </div>
+
+              <div class="glass-card info-card" style="margin-bottom: 2rem">
+                <div class="info-card-icon" aria-hidden="true">
+                  <img src="assets/icons/contact/clock.svg" alt="" />
+                </div>
+                <div>
+                  <div class="info-card-label">Business Hours</div>
+                  <div class="info-card-value">MonñFri: 9 AM ñ 7 PM IST</div>
+                  <p class="info-card-sub">
+                    Sat: 10 AM ñ 2 PM. Closed Sundays &amp; public holidays.
+                  </p>
+                </div>
+              </div>
+
+              <div class="glass-card" style="padding: 1.75rem">
+                <div
+                  style="
+                    font-size: 0.7rem;
+                    letter-spacing: 0.1em;
+                    text-transform: uppercase;
+                    color: var(--emerald);
+                    margin-bottom: 1rem;
+                    font-family: var(--font-mono);
+                  "
+                >
+                  Follow Our Work
+                </div>
+                <div style="display: flex; gap: 0.75rem; flex-wrap: wrap">
+                  <a
+                    href="https://www.linkedin.com/in/mrk-innovations-863a95418"
+                    class="social-link"
+                    aria-label="LinkedIn"
+                    style="
+                      width: 44px;
+                      height: 44px;
+                      border-radius: 10px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><img
+                      src="assets/icons/social/linkedin.svg"
+                      alt=""
+                      style="width: 24px; height: 24px"
+                  /></a>
+                  <a
+                    href="https://www.facebook.com/profile.php?id=61591282379474"
+                    class="social-link"
+                    aria-label="Facebook"
+                    style="
+                      width: 44px;
+                      height: 44px;
+                      border-radius: 10px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><img
+                      src="assets/icons/social/facebook.svg"
+                      alt=""
+                      style="width: 24px; height: 24px"
+                  /></a>
+                  <a
+                    href="https://www.instagram.com/mrkinnovations7"
+                    class="social-link"
+                    aria-label="Instagram"
+                    style="
+                      width: 44px;
+                      height: 44px;
+                      border-radius: 10px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><img
+                      src="assets/icons/social/instagram.svg"
+                      alt=""
+                      style="width: 24px; height: 24px"
+                  /></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ SECTION -->
+      <section
+        id="faq"
+        class="section"
+        style="background: var(--surface)"
+        aria-labelledby="faq-heading"
+      >
+        <div class="container" style="max-width: 760px">
+          <div style="text-align: center; margin-bottom: 3rem">
+            <div
+              class="section-label label"
+              style="justify-content: center; margin-bottom: 1rem"
+            >
+              <span
+                style="
+                  width: 32px;
+                  height: 1px;
+                  background: var(--emerald);
+                  display: inline-block;
+                "
+              ></span>
+              Common Questions
+              <span
+                style="
+                  width: 32px;
+                  height: 1px;
+                  background: var(--emerald);
+                  display: inline-block;
+                "
+              ></span>
+            </div>
+            <h2 id="faq-heading" class="display-md">
+              Frequently Asked <span class="text-emerald">Questions</span>
+            </h2>
+          </div>
+          <div class="faq-list" role="list">
+            <div class="faq-item glass-card" role="listitem">
+              <h3 class="faq-q">How quickly can you start on my project?</h3>
+              <p class="faq-a">
+                We typically begin within 1ñ2 weeks of signing the agreement,
+                depending on team availability. For urgent projects, we can
+                sometimes mobilise within days ó just mention it in your
+                message.
+              </p>
+            </div>
+            <div class="faq-item glass-card" role="listitem">
+              <h3 class="faq-q">Do you work with international clients?</h3>
+              <p class="faq-a">
+                Yes ó we're remote-first and have worked with clients across the
+                US, UK, UAE, Europe, and Southeast Asia. All meetings,
+                documentation, and deliverables are in English.
+              </p>
+            </div>
+            <div class="faq-item glass-card" role="listitem">
+              <h3 class="faq-q">What happens after I submit this form?</h3>
+              <p class="faq-a">
+                Our team reviews your submission and a member of our leadership
+                reaches out within 24 business hours for an initial discovery
+                call. No obligation or hard sell ó just an honest conversation.
+              </p>
+            </div>
+            <div class="faq-item glass-card" role="listitem">
+              <h3 class="faq-q">
+                Do you offer fixed-price or time &amp; materials contracts?
+              </h3>
+              <p class="faq-a">
+                Both ó and we'll recommend the right model for your project
+                during the consultation. Smaller, well-scoped projects are often
+                fixed price. Evolving products work better on a retainer or
+                T&amp;M basis.
+              </p>
+            </div>
+            <div class="faq-item glass-card" role="listitem">
+              <h3 class="faq-q">
+                Can you take over an existing project from another agency?
+              </h3>
+              <p class="faq-a">
+                Yes. We've rescued and scaled several projects mid-flight. We'll
+                do a code audit first so you know exactly what you're working
+                with before we commit to anything.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer role="contentinfo">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-logo-text">MRK <span>Innovations</span></div>
+            <p>
+              Building the future of technology from Mysore, India. End-to-end
+              solutions for startups and enterprises worldwide.
+            </p>
+            <div class="footer-social" role="list">
+              <a
+                href="https://www.linkedin.com/in/mrk-innovations-863a95418"
+                class="social-link"
+                aria-label="LinkedIn"
+                role="listitem"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img src="assets/icons/social/linkedin.svg" alt=""
+              /></a>
+              <a
+                href="https://www.facebook.com/profile.php?id=61591282379474"
+                class="social-link"
+                aria-label="Facebook"
+                role="listitem"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img src="assets/icons/social/facebook.svg" alt=""
+              /></a>
+              <a
+                href="https://www.instagram.com/mrkinnovations7"
+                class="social-link"
+                aria-label="Instagram"
+                role="listitem"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img src="assets/icons/social/instagram.svg" alt=""
+              /></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <nav class="footer-links" aria-label="Services links">
+              <a href="services.html">Web Development</a>
+              <a href="services.html">Mobile Apps</a>
+              <a href="services.html">AI Solutions</a>
+              <a href="services.html">Automation</a>
+              <a href="services.html">Cloud Services</a>
+              <a href="services.html">SaaS Development</a>
+            </nav>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <nav class="footer-links" aria-label="Company links">
+              <a href="about.html">About Us</a>
+              <a href="about.html">Our Team</a>
+              <a href="#">Careers</a>
+              <a href="#">Blog</a>
+              <a href="portfolio.html">Portfolio</a>
+            </nav>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <nav class="footer-links" aria-label="Contact links">
+              <a href="mailto:mrkinnovation7@gmail.com"
+                >mrkinnovation7@gmail.com</a
+              >
+              <a href="tel:+918496010656">+91 84960 10656</a>
+              <a href="#">Mysore, Karnataka</a>
+              <a href="#">India ó 570001</a>
+              <a href="contact.html">Schedule a Call</a>
+            </nav>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            © 2026 <span>MRK Innovations Private Limited</span>. All rights
+            reserved.
           </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact-main" class="section" aria-labelledby="contact-form-heading">
-      <div class="container">
-        <div class="contact-layout">
-
-          <!-- FORM COLUMN -->
-          <div>
-            <div class="glass-card" style="padding: 3rem;">
-
-              <!-- Success state -->
-              <div id="form-success-card" class="form-success-card" role="status" aria-live="polite">
-                <div style="width:64px;height:64px;border-radius:50%;background:rgba(33,241,168,0.12);display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:2rem;" aria-hidden="true">‚úì</div>
-                <h3 style="color:var(--emerald); margin-bottom:0.75rem; font-size:1.5rem;">Message Sent!</h3>
-                <p style="color:var(--grey-2); margin-bottom:1.5rem;">We've received your message and will get back to you within 24 hours at the email you provided.</p>
-                <button class="btn btn-outline" id="send-another-btn" type="button">Send Another Message</button>
-              </div>
-
-              <!-- Form -->
-              <form id="contact-form" novalidate aria-labelledby="contact-form-heading">
-                <h2 id="contact-form-heading" style="font-size:1.3rem; font-weight:700; margin-bottom:2rem; color:var(--white);">
-                  Start a Conversation
-                </h2>
-
-                <div style="display:grid; grid-template-columns:1fr 1fr; gap:0 1.25rem;">
-                  <div class="form-group">
-                    <label class="form-label" for="name">Full Name <span style="color:var(--emerald);" aria-hidden="true">*</span></label>
-                    <input type="text" id="name" name="name" class="form-input" placeholder="Ravikiran M" autocomplete="name" required aria-required="true" aria-describedby="name-error" />
-                    <span class="form-error-msg" id="name-error" role="alert">Please enter your full name.</span>
-                  </div>
-                  <div class="form-group">
-                    <label class="form-label" for="email">Email Address <span style="color:var(--emerald);" aria-hidden="true">*</span></label>
-                    <input type="email" id="email" name="email" class="form-input" placeholder="you@company.com" autocomplete="email" required aria-required="true" aria-describedby="email-error" />
-                    <span class="form-error-msg" id="email-error" role="alert">Please enter a valid email address.</span>
-                  </div>
-                </div>
-
-                <div style="display:grid; grid-template-columns:1fr 1fr; gap:0 1.25rem;">
-                  <div class="form-group">
-                    <label class="form-label" for="company">Company / Organisation</label>
-                    <input type="text" id="company" name="company" class="form-input" placeholder="Acme Corp" autocomplete="organization" />
-                  </div>
-                  <div class="form-group">
-                    <label class="form-label" for="phone">Phone Number</label>
-                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 98XXX XXXXX" autocomplete="tel" />
-                  </div>
-                </div>
-
-                <div class="form-group">
-                  <label class="form-label" for="service">Service You're Interested In <span style="color:var(--emerald);" aria-hidden="true">*</span></label>
-                  <select id="service" name="service" class="form-select" required aria-required="true" aria-describedby="service-error">
-                    <option value="" disabled selected>Select a service‚Ä¶</option>
-                    <option value="web">Web Development</option>
-                    <option value="mobile">Mobile App Development</option>
-                    <option value="ai">AI Solutions</option>
-                    <option value="automation">Automation</option>
-                    <option value="cloud">Cloud Services</option>
-                    <option value="saas">SaaS Development</option>
-                    <option value="desktop">Desktop Applications</option>
-                    <option value="enterprise">Enterprise Solutions</option>
-                    <option value="other">Other / Not Sure Yet</option>
-                  </select>
-                  <span class="form-error-msg" id="service-error" role="alert">Please select a service.</span>
-                </div>
-
-                <div class="form-group">
-                  <label class="form-label" for="budget">Estimated Budget</label>
-                  <select id="budget" name="budget" class="form-select">
-                    <option value="" disabled selected>Select a budget range‚Ä¶</option>
-                    <option value="under5">Under ‚Çπ5 Lakhs</option>
-                    <option value="5to20">‚Çπ5 ‚Äì ‚Çπ20 Lakhs</option>
-                    <option value="20to50">‚Çπ20 ‚Äì ‚Çπ50 Lakhs</option>
-                    <option value="50plus">‚Çπ50 Lakhs+</option>
-                    <option value="discuss">Let's discuss</option>
-                  </select>
-                </div>
-
-                <div class="form-group">
-                  <label class="form-label" for="message">Tell Us About Your Project <span style="color:var(--emerald);" aria-hidden="true">*</span></label>
-                  <textarea id="message" name="message" class="form-textarea" rows="5" placeholder="Briefly describe what you're building, the problem you're solving, or what you need help with‚Ä¶" required aria-required="true" aria-describedby="message-error"></textarea>
-                  <span class="form-error-msg" id="message-error" role="alert">Please describe your project (at least 20 characters).</span>
-                </div>
-
-                <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; margin-top:0.5rem;" id="submit-btn">
-                  <span id="submit-btn-text">Send Message</span>
-                  <span aria-hidden="true">‚Üí</span>
-                </button>
-
-                <p style="font-size:0.75rem; color:var(--grey-3); margin-top:1rem; text-align:center;">
-                  We respond within 24 hours. No spam, no cold calls.
-                </p>
-              </form>
-
-            </div>
-          </div>
-
-          <!-- INFO COLUMN -->
-          <div class="contact-info-col">
-            <div class="glass-card info-card" style="margin-bottom:1rem;">
-              <div class="info-card-icon" aria-hidden="true">‚úâ</div>
-              <div>
-                <div class="info-card-label">Email Us</div>
-                <a href="mailto:contact@mrkinnovations.in" class="info-card-value">contact@mrkinnovations.in</a>
-                <p class="info-card-sub">We respond within 24 hours on business days.</p>
-              </div>
-            </div>
-
-            <div class="glass-card info-card" style="margin-bottom:1rem;">
-              <div class="info-card-icon" aria-hidden="true">‚òé</div>
-              <div>
-                <div class="info-card-label">Call Us</div>
-                <a href="tel:+919800000000" class="info-card-value">+91 98XXX XXXXX</a>
-                <p class="info-card-sub">Mon‚ÄìFri, 9 AM ‚Äì 7 PM IST</p>
-              </div>
-            </div>
-
-            <div class="glass-card info-card" style="margin-bottom:1rem;">
-              <div class="info-card-icon" aria-hidden="true">üìç</div>
-              <div>
-                <div class="info-card-label">Our Location</div>
-                <div class="info-card-value">Mysore, Karnataka</div>
-                <p class="info-card-sub">India ‚Äî 570001. Remote-first, serving clients worldwide.</p>
-              </div>
-            </div>
-
-            <div class="glass-card info-card" style="margin-bottom:2rem;">
-              <div class="info-card-icon" aria-hidden="true">üïê</div>
-              <div>
-                <div class="info-card-label">Business Hours</div>
-                <div class="info-card-value">Mon‚ÄìFri: 9 AM ‚Äì 7 PM IST</div>
-                <p class="info-card-sub">Sat: 10 AM ‚Äì 2 PM. Closed Sundays &amp; public holidays.</p>
-              </div>
-            </div>
-
-            <div class="glass-card" style="padding:1.75rem;">
-              <div style="font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--emerald); margin-bottom:1rem; font-family:var(--font-mono);">Follow Our Work</div>
-              <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
-                <a href="#" class="social-link" aria-label="LinkedIn" style="width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;">in</a>
-                <a href="#" class="social-link" aria-label="Twitter / X" style="width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;">ùïè</a>
-                <a href="#" class="social-link" aria-label="GitHub" style="width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;">gh</a>
-                <a href="#" class="social-link" aria-label="Instagram" style="width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;">ig</a>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ SECTION -->
-    <section id="faq" class="section" style="background:var(--surface);" aria-labelledby="faq-heading">
-      <div class="container" style="max-width:760px;">
-        <div style="text-align:center; margin-bottom:3rem;">
-          <div class="section-label label" style="justify-content:center; margin-bottom:1rem;">
-            <span style="width:32px;height:1px;background:var(--emerald);display:inline-block;"></span>
-            Common Questions
-            <span style="width:32px;height:1px;background:var(--emerald);display:inline-block;"></span>
-          </div>
-          <h2 id="faq-heading" class="display-md">Frequently Asked <span class="text-emerald">Questions</span></h2>
-        </div>
-        <div class="faq-list" role="list">
-          <div class="faq-item glass-card" role="listitem">
-            <h3 class="faq-q">How quickly can you start on my project?</h3>
-            <p class="faq-a">We typically begin within 1‚Äì2 weeks of signing the agreement, depending on team availability. For urgent projects, we can sometimes mobilise within days ‚Äî just mention it in your message.</p>
-          </div>
-          <div class="faq-item glass-card" role="listitem">
-            <h3 class="faq-q">Do you work with international clients?</h3>
-            <p class="faq-a">Yes ‚Äî we're remote-first and have worked with clients across the US, UK, UAE, Europe, and Southeast Asia. All meetings, documentation, and deliverables are in English.</p>
-          </div>
-          <div class="faq-item glass-card" role="listitem">
-            <h3 class="faq-q">What happens after I submit this form?</h3>
-            <p class="faq-a">Our team reviews your submission and a member of our leadership reaches out within 24 business hours for an initial discovery call. No obligation or hard sell ‚Äî just an honest conversation.</p>
-          </div>
-          <div class="faq-item glass-card" role="listitem">
-            <h3 class="faq-q">Do you offer fixed-price or time &amp; materials contracts?</h3>
-            <p class="faq-a">Both ‚Äî and we'll recommend the right model for your project during the consultation. Smaller, well-scoped projects are often fixed price. Evolving products work better on a retainer or T&amp;M basis.</p>
-          </div>
-          <div class="faq-item glass-card" role="listitem">
-            <h3 class="faq-q">Can you take over an existing project from another agency?</h3>
-            <p class="faq-a">Yes. We've rescued and scaled several projects mid-flight. We'll do a code audit first so you know exactly what you're working with before we commit to anything.</p>
+          <p>Made with <span>?</span> in Mysore, India</p>
+          <div style="display: flex; gap: 1.5rem">
+            <a href="#" style="font-size: 0.8rem; color: var(--grey-3)"
+              >Privacy Policy</a
+            >
+            <a href="#" style="font-size: 0.8rem; color: var(--grey-3)"
+              >Terms of Service</a
+            >
           </div>
         </div>
       </div>
-    </section>
+    </footer>
 
-  </main>
-
-  <!-- FOOTER -->
-  <footer role="contentinfo">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <div class="footer-logo-text">MRK <span>Innovations</span></div>
-          <p>Building the future of technology from Mysore, India. End-to-end solutions for startups and enterprises worldwide.</p>
-          <div class="footer-social" role="list">
-            <a href="#" class="social-link" aria-label="LinkedIn" role="listitem">in</a>
-            <a href="#" class="social-link" aria-label="Twitter / X" role="listitem">ùïè</a>
-            <a href="#" class="social-link" aria-label="GitHub" role="listitem">gh</a>
-            <a href="#" class="social-link" aria-label="Instagram" role="listitem">ig</a>
-          </div>
-        </div>
-        <div class="footer-col">
-          <h4>Services</h4>
-          <nav class="footer-links" aria-label="Services links">
-            <a href="services.html">Web Development</a>
-            <a href="services.html">Mobile Apps</a>
-            <a href="services.html">AI Solutions</a>
-            <a href="services.html">Automation</a>
-            <a href="services.html">Cloud Services</a>
-            <a href="services.html">SaaS Development</a>
-          </nav>
-        </div>
-        <div class="footer-col">
-          <h4>Company</h4>
-          <nav class="footer-links" aria-label="Company links">
-            <a href="about.html">About Us</a>
-            <a href="about.html">Our Team</a>
-            <a href="#">Careers</a>
-            <a href="#">Blog</a>
-            <a href="#">Press</a>
-          </nav>
-        </div>
-        <div class="footer-col">
-          <h4>Contact</h4>
-          <nav class="footer-links" aria-label="Contact links">
-            <a href="mailto:contact@mrkinnovations.in">contact@mrkinnovations.in</a>
-            <a href="#">+91 98XXX XXXXX</a>
-            <a href="#">Mysore, Karnataka</a>
-            <a href="#">India ‚Äî 570001</a>
-            <a href="contact.html">Schedule a Call</a>
-          </nav>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>¬© 2025 <span>MRK Innovations Private Limited</span>. All rights reserved.</p>
-        <p>Made with <span>‚ô•</span> in Mysore, India</p>
-        <div style="display:flex; gap:1.5rem;">
-          <a href="#" style="font-size:0.8rem; color:var(--grey-3);">Privacy Policy</a>
-          <a href="#" style="font-size:0.8rem; color:var(--grey-3);">Terms of Service</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/animations.js" defer></script>
-  <script src="js/advanced-animations.js" defer></script>
-  <script src="js/main.js" defer></script>
-
-</body>
+    <script src="js/animations.js" defer></script>
+    <script src="js/advanced-animations.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
 </html>
