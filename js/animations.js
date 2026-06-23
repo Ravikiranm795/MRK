@@ -57,7 +57,7 @@ function initParticles() {
   });
 
   const particles = [];
-  const count = window.innerWidth < 768 ? 45 : 80;
+  const count = window.innerWidth < 768 ? 59 : 104;
   const CONNECTION_DIST = 150;
 
   class Particle {
@@ -79,9 +79,12 @@ function initParticles() {
       if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
     }
     draw() {
+      const dx = this.x - mouseX;
+      const dy = this.y - mouseY;
+      const isHovered = (dx * dx + dy * dy) < (hoverRadius * hoverRadius);
       ctx.beginPath();
       ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(33, 241, 168, ${this.opacity})`;
+      ctx.fillStyle = isHovered ? `rgba(33, 241, 168, ${this.opacity + 0.3})` : `rgba(160, 160, 160, ${this.opacity})`;
       ctx.fill();
     }
   }
@@ -232,12 +235,17 @@ function initGSAP() {
   gsap.utils.toArray('.hero-stat-num').forEach(el => {
     const text = el.textContent;
     const num = parseInt(text);
-    const suffix = text.replace(/[0-9]/g, '');
+    const suffix = text.replace(/[0-9]/g, '').trim();
     if (isNaN(num)) return;
-    gsap.from({ val: 0 }, {
+    el.innerHTML = '0<span>' + suffix + '</span>';
+    gsap.to({ val: 0 }, {
       val: num, duration: 2, ease: 'power2.out', delay: 1.5,
       onUpdate: function () {
         el.innerHTML = Math.round(this.targets()[0].val) + '<span>' + suffix + '</span>';
+      },
+      onComplete: function () {
+        gsap.fromTo(el, { scale: 1.3 }, { scale: 1, duration: 0.4, ease: 'back.out(2)' });
+        gsap.fromTo(el, { color: '#21F1A8' }, { color: 'var(--white)', duration: 0.8, ease: 'power1.out' });
       }
     });
   });

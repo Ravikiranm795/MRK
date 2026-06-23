@@ -991,6 +991,7 @@ footer {
 .footer-bottom span { color: var(--emerald); }
 .footer-logo-text { font-size: 1rem; font-weight: 800; letter-spacing: 0.1em; }
 .footer-logo-text span { color: var(--emerald); }
+img.footer-logo-img { width: 18rem; }
 
 /* ═══════════════════════════════════════════
    ADVANCED ANIMATION STYLES
@@ -1540,9 +1541,8 @@ footer {
    NAV LOGO IMAGE
 ═══════════════════════════════════════════ */
 .nav-logo-img {
-  height: 32px; width: auto;
+  height: 4rem; width: auto;
   border-radius: 6px; padding: 4px 8px;
-  background: rgba(255,255,255,0.92);
 }
 [data-theme="light"] .nav-logo-img { background: rgba(255,255,255,0.7); }
 .sr-only {
